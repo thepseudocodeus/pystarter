@@ -1,0 +1,12 @@
+packages:
+  - PyYAML
+  - InquirerPy
+  - tqdm
+  - sqlite-utils
+  - loguru
+
+commands:
+  - echo "Setup step 1"
+  - echo "Setup step 2"
+
+retry_attempts: 3

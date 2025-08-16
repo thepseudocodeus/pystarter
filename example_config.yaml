@@ -1,0 +1,60 @@
+# Main application configuration
+app_name: "User Insights Dashboard"
+version: "1.0.0"
+
+# Data processing configuration
+processor_config:
+  training_data:
+    required_columns:
+      - user_id
+      - date
+      - completed_modules
+      - total_modules
+      - time_spent_minutes
+      - module_name
+    completion_rate_threshold: 0.8
+    time_spent_outlier_threshold: 180 # in minutes
+
+  search_data:
+    required_columns:
+      - user_id
+      - date
+      - search_term
+    min_search_frequency: 5
+    max_top_terms: 10
+
+# Visualization settings
+visualization:
+  color_scheme:
+    primary: "#1f77b4"
+    secondary: "#ff7f0e"
+    accent: "#2ca02c"
+  chart_defaults:
+    width: 800
+    height: 400
+
+# External API configuration (if needed)
+external_api:
+  url: "https://api.example.com/user-data"
+  timeout: 30
+  retry_attempts: 3
+
+# Logging configuration
+logging:
+  level: "INFO"
+  file_path: "app_logs.log"
+
+# Performance settings
+performance:
+  cache_expiry: 3600 # in seconds
+  max_rows_display: 1000
+
+# Feature flags
+features:
+  enable_advanced_analytics: true
+  enable_user_feedback: false
+
+# Security settings
+security:
+  data_encryption: true
+  max_file_size_mb: 100

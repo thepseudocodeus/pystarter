@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "installer_pipeline_devcontainer"
+version = "0.1.0"
+description = "Modular pipeline with devcontainer, SQLite monad, retries"
+authors = ["You <you@example.com>"]
+packages = [{ include = "core" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+PyYAML = "^6.0"
+InquirerPy = "^0.3.4"
+tqdm = "^4.66.1"
+loguru = "^0.7.2"
+sqlite-utils = "^3.34"
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.4"
+pytest-mock = "^3.11"
+black = "^23.9"
+isort = "^6.0"
+
+[tool.poetry.scripts]
+pipeline = "supervisor:main"
